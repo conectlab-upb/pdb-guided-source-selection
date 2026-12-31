@@ -1,0 +1,10 @@
+no,assembly,file,exit_code,seconds
+1,Demo.Core,Demo.Core\Discount.cs,0,0.162
+2,Demo.Core,Demo.Core\Money.cs,0,0.140
+3,Demo.Core,Demo.Core\Order.cs,0,0.142
+4,Demo.Core,Demo.Core\OrderLine.cs,0,0.128
+5,Demo.Core,Demo.Core\OrderStatus.cs,0,0.137
+6,Demo.Core,Demo.Core\TextTools.cs,0,0.151
+7,Demo.Service,Demo.Service\OrderFormatter.cs,0,0.122
+8,Demo.Service,Demo.Service\OrderPrinter.cs,0,0.133
+9,Demo.Service,Demo.Service\OrderService.cs,0,0.146
