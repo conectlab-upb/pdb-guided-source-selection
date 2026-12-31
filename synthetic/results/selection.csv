@@ -1,0 +1,10 @@
+assembly,file,algorithm,checksum_result,decision
+Demo.Core,demo.core\discount.cs,MD5,differs,decompile
+Demo.Core,demo.core\money.cs,MD5,match,keep
+Demo.Core,demo.core\order.cs,MD5,match,keep
+Demo.Core,demo.core\orderline.cs,MD5,match,keep
+Demo.Core,demo.core\texttools.cs,MD5,differs,decompile
+Demo.Service,demo.service\orderformatter.cs,MD5,differs,decompile
+Demo.Service,demo.service\orderprinter.cs,MD5,match,keep
+Demo.Service,demo.service\orderservice.cs,MD5,match,keep
+Demo.Service,demo.service\stockchecker.cs,MD5,not_in_source_tree,decompile

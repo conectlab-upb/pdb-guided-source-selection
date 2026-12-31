@@ -1,0 +1,6 @@
+file,operator,line
+demo.core\discount.cs,logical_and,21
+demo.core\money.cs,string_literal,13
+demo.service\orderformatter.cs,string_literal,11
+demo.service\orderservice.cs,return_value,34
+demo.service\stockchecker.cs,relational_less_than,20

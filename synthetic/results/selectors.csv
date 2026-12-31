@@ -1,0 +1,10 @@
+assembly,file,checksum_result,trial_result,decision_checksum,decision_trial,discordant
+Demo.Core,demo.core\discount.cs,differs,il_different,decompile,decompile,0
+Demo.Core,demo.core\money.cs,match,il_identical,keep,keep,0
+Demo.Core,demo.core\order.cs,match,il_identical,keep,keep,0
+Demo.Core,demo.core\orderline.cs,match,il_identical,keep,keep,0
+Demo.Core,demo.core\texttools.cs,differs,il_identical,decompile,keep,1
+Demo.Service,demo.service\orderformatter.cs,differs,il_different,decompile,decompile,0
+Demo.Service,demo.service\orderprinter.cs,match,il_identical,keep,keep,0
+Demo.Service,demo.service\orderservice.cs,match,il_identical,keep,keep,0
+Demo.Service,demo.service\stockchecker.cs,not_in_source_tree,no_candidate,decompile,decompile,0

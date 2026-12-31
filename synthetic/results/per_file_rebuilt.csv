@@ -1,0 +1,10 @@
+assembly,file,types,il_vs_production
+Demo.Core,demo.core\discount.cs,1,identical
+Demo.Core,demo.core\money.cs,1,identical
+Demo.Core,demo.core\order.cs,1,identical
+Demo.Core,demo.core\orderline.cs,1,identical
+Demo.Core,demo.core\texttools.cs,1,identical
+Demo.Service,demo.service\orderformatter.cs,1,identical
+Demo.Service,demo.service\orderprinter.cs,1,identical
+Demo.Service,demo.service\orderservice.cs,1,identical
+Demo.Service,demo.service\stockchecker.cs,1,identical
